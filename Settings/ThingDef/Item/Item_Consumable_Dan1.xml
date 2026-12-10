@@ -1,0 +1,324 @@
+<ThingDefs><List>
+
+	<ThingDef Type="Item" Name="Item_Dan_TianJi" Parent="DanBase">
+		<ThingName>天机丹</ThingName>
+		<TexPath>res\Sprs\object\object_jianwan01</TexPath>
+		<Desc>秘制丹药，食用后大幅度降低道行。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>10</Beauty>
+		<ElementKind>Jin</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Rot</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_DecreaseAbilityLv</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_JinEssence" count = "1"/>
+					<Item name = "Item_StarEssence" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_TianLing" Parent="DanBase">
+		<ThingName>天灵丹</ThingName>
+		<TexPath>res\Sprs\object\object_jianwan01</TexPath>
+		<Desc>秘制丹药，食用后获取3,000,000灵气，并在6个时辰内加速灵气恢复。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>10</Beauty>
+		<ElementKind>Mu</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Rot</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_Ling1</Modifier>
+				<Ling>3000000</Ling>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_MuEssence" count = "1"/>
+					<Item name = "Item_MagicHerb" count = "150"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_TianYuan" Parent="DanBase">
+		<ThingName>天元丹</ThingName>
+		<TexPath>res\Sprs\object\object_jianwan01</TexPath>
+		<Desc>秘制丹药，食用后获取1000精元。</Desc>	
+		<Tags>
+			<Tag Name="Tame" Level="1000"/>
+			<Tag Name="TameLing" Level="1"/>
+		</Tags>
+		<Rate>12</Rate>
+		<Beauty>10</Beauty>
+		<ElementKind>Shui</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Rot</li>
+			</PhysicalLables>
+			<Food>
+				<EatDirectable>1</EatDirectable>
+				<PracticeNutrition>1000</PracticeNutrition>
+			</Food>	
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_ShuiEssence" count = "1"/>
+					<Item name = "Item_GanodermaLucidum" count = "150"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_TianYan" Parent="DanBase">
+		<ThingName>天衍丹</ThingName>
+		<TexPath>res\Sprs\object\object_jianwan01</TexPath>
+		<Desc>秘制丹药，食用后获取256寿元。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>10</Beauty>
+		<ElementKind>Huo</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Rot</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_IncreaseLife4</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_HuoEssence" count = "1"/>
+					<Item name = "Item_LifeStream" count = "1"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_HeDao" Parent="DanBase">
+		<ThingName>合道丹</ThingName>
+		<TexPath>res\Sprs\object\object_jianwan01</TexPath>
+		<Desc>天人合一，人道相合。食用后降低天谴。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>10</Beauty>
+		<ElementKind>Tu</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Rot</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_DecreaseGodPenalty</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_TuEssence" count = "1"/>
+					<Item name = "Item_Ginseng" count = "150"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_ShenLing" Parent="DanBase">
+		<ThingName>神灵丹</ThingName>
+		<TexPath>res\Sprs\object\object_jianwan01</TexPath>
+		<Desc>增加根本灵气。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>10</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>GreatThing_Attack</li>
+				<li>GreatThing_Ling</li>
+				<li>GreatThing_Fly</li>
+				<li>GreatThing_Rot</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_AddLingBase</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_LingCrystal" count = "1"/>
+					<Item name = "Item_SoulPearl" count = "5"/>
+					<Item name = "Item_MonsterBlood" count = "20"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_WaiDao_XiuLian" Parent="DanBase">
+		<ThingName>外道修身丹</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+		<Desc>增加修炼速度。</Desc>	
+		<Rate>9</Rate>
+		<Beauty>5</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_HundredRefine</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_SoulCrystalNing" count = "9"/>
+					<Item name = "Item_MagicHerb" count = "81"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_WaiDao_FaBaoDamage" Parent="DanBase">
+		<ThingName>外道剑神丹</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+		<Desc>[慎用]从根本上增加法宝伤害。</Desc>	
+		<Rate>9</Rate>
+		<Beauty>5</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_WaiDao_FaBaoDamage</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_SoulCrystalYou" count = "1"/>
+					<Item name = "Item_LingStone" count = "81"/>
+					<Item name = "Item_MagicHerb" count = "81"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_WaiDao_ShuDamage" Parent="DanBase">
+		<ThingName>外道通天丹</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+		<Desc>[慎用]从根本上增加法术伤害。</Desc>	
+		<Rate>9</Rate>
+		<Beauty>5</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Dan_WaiDao_ShuDamage</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_SoulCrystalYou" count = "1"/>
+					<Item name = "Item_LingStone" count = "81"/>
+					<Item name = "Item_GanodermaLucidum" count = "81"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="Item_Dan_WaiDao_AddFaBaoCount" Parent="DanBase">
+		<ThingName>外道剑灵丹</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao01</TexPath>
+		<Desc>[慎用]最大法宝数加一。</Desc>	
+		<Rate>9</Rate>
+		<Beauty>5</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>Modifier_Item_Dan_FabaoNumAdd</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>500</WorkToMake>
+				<CostItems>
+					<Item name = "Item_SoulCrystalLing" count = "1"/>
+					<Item name = "Item_LingStone" count = "81"/>
+					<Item name = "Item_Mint" count = "81"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+		<Element>
+			<Kind>None</Kind>
+			<Value>0</Value>   
+		</Element>
+	</ThingDef>
+	
+</List></ThingDefs>

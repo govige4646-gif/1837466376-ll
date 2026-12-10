@@ -1,0 +1,54 @@
+<Places><List>
+<!--
+	<Place Name="Place_Espionage">
+		<Level>3</Level>
+		<Scale>0.75</Scale>
+		<School>-1</School>
+		<UnLocked>0</UnLocked>
+		<ExploreNum>0</ExploreNum>
+		<Location  X="683" Y="981"/>
+		<Icon>res/Sprs/map/map_xuanwo01</Icon>
+		<DisplayName>仙界办事处</DisplayName>
+		<UnLocked>1</UnLocked>
+		<Desc>仙界驻下界办事处，或者你可以在这里寻求帮助。</Desc>
+		
+		<Events>
+			<li Name="Story_Espionage" Rate="1"/>
+		</Events>
+		
+		
+		<Events>
+			<li Name="Espionage" Rate="1"/>
+		</Events>
+		
+		<Events><!{1}** 除外都是随便逛逛**{1}>
+			<li Name="HighFind" Rate="0.1"/>
+			<li Name="Story" Rate="0.2"/>
+		</Events>
+		<Produce>
+			<li>
+				<ThingDef>Item_Wood</ThingDef>
+				<Count>4</Count>
+			</li>
+		</Produce>
+		<HighProduce>
+			<li>
+				<ThingDef>Item_WeaponSword</ThingDef>
+				<Stuff>Item_IronBlock</Stuff>
+				<Count>1</Count>
+			</li> 
+		</HighProduce></Place>-->
+	
+	<!--
+    <Place Name="Place_Espionage" Parent="Place_Level3Base">
+		<Location X="50" Y="50"/>
+		<Icon>res/Sprs/map/map_xuanwo01</Icon>
+		<DisplayName>仙界办事处</DisplayName>
+		<UnLocked>1</UnLocked>
+		<Desc>仙界驻下界办事处，或者你可以在这里寻求帮助。</Desc>
+		<Events>
+			<li Name="Espionage" Rate="1"/>
+		</Events>
+	</Place>-->
+	
+</List></Places>

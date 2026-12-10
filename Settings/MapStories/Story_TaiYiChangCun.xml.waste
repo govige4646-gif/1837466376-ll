@@ -1,0 +1,234 @@
+﻿<Stories><List>	
+	<!--Entrance-->
+	
+	<Story Name="Story_Espionage"  Parent="BaseFillingStory">
+		<DisplayName>仙界办事处</DisplayName>
+		<Desc>[NAME]来到了仙界驻下界办事处，你需要做点什么呢。</Desc>
+		<Selections>
+			<li>
+				<Display>采购物资</Display>
+				<OKResult>me:TriggerStory("Buddhism_Base");</OKResult>
+			</li>
+			<li>
+				<Display>声望调整</Display>
+				<OKResult>me:TriggerStory("Modify_Popularity");</OKResult>
+			</li>
+			<li>
+				<Display>关系调整</Display>
+				<OKResult>me:TriggerStory("Modify_RelationShip_0");</OKResult>
+			</li>
+			
+			<li>
+				<Display>离去</Display>
+				<OKResult><![CDATA[	
+				me:AddMsg(XT("[NAME]什么都不想做了，还是离开这里吧。"));
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Buddhism_Base"  Parent="BaseFillingStory">
+		<DisplayName>采购物资</DisplayName>
+		<Desc>[NAME]决定采购一批物资回山门。</Desc>
+		<!--获取基数约为500的食物-->
+		<ItemCache>  <!--食物池子 原料-->
+			<li>
+				<!--面粉-->
+				<ThingDef>Item_Flour</ThingDef>
+				<Count>600</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<!--鸡肉-->
+				<ThingDef>Item_ChickenMeat</ThingDef>
+				<Count>400</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li>
+				<!--莲藕-->
+				<ThingDef>Item_Lotusroot</ThingDef>
+				<Count>400</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li><!--香菇-->
+				<ThingDef>Item_Mushroom</ThingDef>
+				<Count>600</Count>
+				<Rate>0.05</Rate>
+			</li>
+			<li><!--鱼肉-->
+				<ThingDef>Item_FishMeat</ThingDef>
+				<Count>600</Count>
+				<Rate>0.05</Rate>
+			</li>
+		</ItemCache>
+		<ItemCache2>  <!--石材池子-->
+			<li><!--天柱石-->
+				<ThingDef>Item_SkyStone</ThingDef>
+				<Count>400</Count>
+				<Rate>0.05</Rate>
+			</li>
+		</ItemCache2>
+		<ItemCache3>  <!--木料池子-->
+			<li>
+				<ThingDef>Item_ParasolWood</ThingDef>
+				<Count>500</Count>
+				<Rate>0.05</Rate>
+			</li>
+		</ItemCache3>
+		<ItemCache4>  <!--金属池子-->
+			<li><!--星髓-->
+				<ThingDef>Item_StarEssenceBlock</ThingDef>
+				<Count>200</Count>
+				<Rate>0.05</Rate>
+			</li>
+		</ItemCache4>
+		<ItemCache5>  <!--灵石池子-->
+			<li>
+				<ThingDef>Item_LingCrystal</ThingDef>
+				<Count>500</Count>
+				<Rate>0.05</Rate>
+			</li>
+		</ItemCache5>
+		<Selections>
+			<li>
+				<Display>采购食物</Display>
+				<OKResult>me:DropAwardItemFromCache(story.ItemCache, 1, 1);me:TriggerStory("Story_Espionage");
+				</OKResult>
+			</li>
+			<li>
+				<Display>采购石材</Display>
+				<OKResult>me:DropAwardItemFromCache(story.ItemCache2, 1, 1);me:TriggerStory("Story_Espionage");
+				</OKResult>
+			</li>
+			<li>
+				<Display>采购木材</Display>
+				<OKResult>me:DropAwardItemFromCache(story.ItemCache3, 1, 1);me:TriggerStory("Story_Espionage");
+				</OKResult>
+			</li>
+			<li>
+				<Display>采购金属</Display>
+				<OKResult>me:DropAwardItemFromCache(story.ItemCache4, 1, 1);me:TriggerStory("Story_Espionage");
+				</OKResult>
+			</li>
+			<li>
+				<Display>采购灵石</Display>
+				<OKResult>me:DropAwardItemFromCache(story.ItemCache5, 1, 1);me:TriggerStory("Story_Espionage");
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Modify_Popularity"  Parent="BaseFillingStory">
+		<DisplayName>声望调整</DisplayName>
+		<Desc>[NAME]想要调整门派的声望。</Desc>
+		<Selections>
+			<li>
+				<Display>隐藏</Display>
+				<Tip>降低500门派声望</Tip>
+				<OKResult>me:AddSchoolScore(1,-500);me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+			<li>
+				<Display>复兴</Display>
+				<Tip>增加500门派声望</Tip>
+				<OKResult>me:AddSchoolScore(1,500);me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+			<li>
+				<Display>赎罪</Display>
+				<Tip>降低邪派声望500</Tip>
+				<OKResult>me:AddSchoolScore(3,-500);me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+			<li>
+				<Display>归隐</Display>
+				<Tip>降低正道声望500</Tip>
+				<OKResult>me:AddSchoolScore(2,-500);me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+			<li>
+				<Display>还没想好</Display>
+				<OKResult>me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Modify_RelationShip_0"  Parent="BaseFillingStory">
+		<DisplayName>关系调整</DisplayName>
+		<Desc>[NAME]想要调整与其他门派的关系。</Desc>
+		<Selections>
+			<li>
+				<Display>丹霞洞天</Display>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>昆仑宫</Display>
+				<OKResult>story.School = 2;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>极天宫</Display>
+				<OKResult>story.School = 3;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>紫霄宗</Display>
+				<OKResult>story.School = 4;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>正一道</Display>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>story.School = 5;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>青莲剑宗</Display>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>story.School = 6;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>栖霞洞天</Display>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>story.School = 7;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>百蛮山</Display>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>story.School = 8;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>七仟坞</Display>
+				<OKResult>story.School = 9;me:TriggerStory("Modify_RelationShip_1");</OKResult>
+				<OKResult>me.SetFlag(3401,1);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>七杀魔宫</Display>
+				<OKResult>me.SetFlag(3401,10);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>合欢派</Display>
+				<OKResult>me.SetFlag(3401,11);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+			<li>
+				<Display>万妖殿</Display>
+				<OKResult>me.SetFlag(3401,12);me:TriggerStory("Modify_RelationShip_1");</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="Modify_RelationShip_1"  Parent="BaseFillingStory">
+		<DisplayName>关系调整</DisplayName>
+		<Desc>[NAME]想要怎样调整呢。</Desc>
+		<Selections>
+			<li>
+				<Display>关系增加</Display>
+				<OKResult>me:AddSchoolRelation(me.GetFlag(3401),500);me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+			<li>
+				<Display>关系降低</Display>
+				<OKResult>me:AddSchoolRelation(me.GetFlag(3401),-500);me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+			<li>
+				<Display>还是算了</Display>
+				<OKResult>me:TriggerStory("Story_Espionage");</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

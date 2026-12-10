@@ -1,0 +1,65 @@
+<Places><List>	
+	<Place Name="Place_Espionage">
+		<Level>3</Level>
+		<Scale>0.75</Scale>
+		<School>-1</School>
+		<UnLocked>0</UnLocked>
+		<ExploreNum>0</ExploreNum>
+		<Location X="700" Y="981"/>
+		<DisplayName>仙界办事处0</DisplayName>
+		<Desc>仙界驻下界办事处，或者你可以在这里寻求帮助。</Desc>
+		<Icon>res/Sprs/map/map_shan02</Icon>
+		<Events>
+			<li Name="City" Rate="100"/>
+		</Events>
+	</Place>
+	
+	<Place Name="Place_CunLuo_01" Parent="Place_Level2Base">
+		<Location X="1223" Y="950"/>
+		<Scale>0.75</Scale>
+		<Icon>res/Sprs/map/map_tongyong01</Icon>
+		<DisplayName>仙界办事处1</DisplayName>
+		<Desc>十里八乡的村民，经常到这里买卖货物，久而久之，这里成为了一个远近闻名的集市。</Desc>
+		<UnLocked>1</UnLocked>
+		<Events>
+			<li Name="City" Rate="100"/>
+		</Events>
+	</Place>
+	
+	<Place Name="Place_CunLuo_02" Parent="Place_Level2Base">
+		<Location X="1400" Y="889"/>
+		<Scale>0.75</Scale>
+		<Icon>res/Sprs/map/map_tongyong01</Icon>
+		<DisplayName>仙界办事处2</DisplayName>
+		<Desc>十里八乡的村民，经常到这里买卖货物，久而久之，这里成为了一个远近闻名的集市。</Desc>
+		<UnLocked>1</UnLocked>
+		<Events>
+			<li Name="City" Rate="100"/>
+		</Events>
+		
+	</Place>
+	
+	<Place Name="Place_CunLuo_03" Parent="Place_Level2Base">
+		<Location X="1597" Y="774"/>
+		<Scale>0.75</Scale>
+		<Icon>res/Sprs/map/map_tongyong01</Icon>
+		<DisplayName>仙界办事处3</DisplayName>
+		<Desc>测试地点2。</Desc>
+		<UnLocked>1</UnLocked>
+		<Events>
+			<li Name="City" Rate="100"/>
+		</Events>
+	</Place>
+	
+	<Place Name="Place_CunLuo_04" Parent="Place_Level2Base">
+		<Location X="1100" Y="770"/>
+		<Scale>0.75</Scale>
+		<Icon>res/Sprs/map/map_tongyong01</Icon>
+		<DisplayName>仙界办事处4</DisplayName>
+		<Desc>测试地点3</Desc>
+		<UnLocked>1</UnLocked>
+		<Events>
+			<li Name="City" Rate="100"/>
+		</Events>
+	</Place>
+</List></Places>

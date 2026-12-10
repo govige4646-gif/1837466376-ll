@@ -1,0 +1,108 @@
+<Spells><List>	
+    <Spell Name="Spell_waimen">
+		<DisplayName>外门符</DisplayName>
+		<Desc>大幅度提升外门弟子各种能力。</Desc>
+		<Template>Spell/main_texture_bihan01</Template>
+		<Effects>
+			<li Name="RecoveryPower" AddP="5"/>
+			<li Name="MoveSpeed" AddP="5"/>
+			<li Name="GlobalEfficiency" AddP="10"/>
+			<li Name="MadeQualityAddValue" AddV="50"/>
+			<li Name="TreatmentExpectQuality" AddP="100"/>
+			<li Name="TreatSuccessChance" AddP="100"/>
+			<li Name="SmithingSpeed" AddP="10"/>
+			<li Name="HandworkSpeed" AddP="10"/>
+			<li Name="CleanSpeed" AddP="10"/>	
+			<li Name="ComfyTMax" AddV="40"/>
+			<li Name="ToleranceTMax" AddV="200"/>
+			<li Name="ComfyTMin" AddV="-30"/>
+			<li Name="ToleranceTMin" AddV="-100"/>
+			<li Name="BaseEmotionAddV" AddV="200"/>	
+			<li Name="BasepracticeSpeedCoefficient" AddP="20"/>
+		</Effects>
+	</Spell>
+	<Spell Name="Spell_qinglong">
+		<DisplayName>青龙符</DisplayName>
+		<Desc>大幅度提升内门弟子各种能力。</Desc>
+		<Template>Spell/main_texture_bishu01</Template>
+		<Effects>
+			<li Name="RecoveryPower" AddP="10"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="10"/>
+			<li Name="PainTolerance" AddP="10"/>
+			<li Name="MoveSpeed" AddP="5"/>
+			<li Name="ComfyTMax" AddV="40"/>
+			<li Name="ToleranceTMax" AddV="200"/>
+			<li Name="ComfyTMin" AddV="-40"/>
+			<li Name="ToleranceTMin" AddV="-200"/>
+			<li Name="BaseEmotionAddV" AddV="100"/>	
+			<li Name="WorldMapFlySpeedAddP" AddV="20"/>
+			<li Name="PracticeRateAddPFromDan" AddP="10"/>
+			<li Name="ExperienceNeckTimeCostCoefficient" AddP="-0.5"/>
+			<li Name="NpcFight_BaseHitChance" AddV="10"/>
+			<li Name="NpcFight_BaseDodgeChance" AddV="10"/>
+			<li Name="IntelligenceSkillEXPConstant" AddP="20"/>
+			<li Name="MindStateBaseValue" AddV="100"/>
+			<li Name="SpeedOfMindStateCoefficient" AddP="-1"/>
+			<li Name="LingAbsorbSpeed" AddP="150"/>
+			<li Name="NpcLingMaxValue" AddP="5"/>
+			<li Name="NpcLingMaxValue" AddV="1000000"/>
+			<li Name="NpcFight_FabaoLingRecoverAddP" AddP="1.50"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="2"/>
+		</Effects>
+	</Spell>
+	<Spell Name="Spell_tiangong">
+		<DisplayName>天工符</DisplayName>
+		<Desc>大幅度提升炼丹炼宝能力</Desc>
+		<Template>Spell/main_texture_bishu01</Template>
+		<Effects>
+			<li Name="DanMake_SpeedAddV" AddP="10"/>
+			<li Name="DanMake_SuccessRateAddV" AddP="100"/>
+			<li Name="DanMake_YieldAddP" AddP="30"/>
+			<li Name="FabaoMake_SpeedAddV" AddV="20"/>
+			<li Name="FabaoMake_SuccessRateAddV" AddV="100"/>
+			<li Name="FabaoMake_QualityAddV" AddV="100"/>
+			<li Name="FabaoMake_LingInheritRateAddV" AddV="10"/>
+			<li Name="FabaoMake_TwelveRateChance" AddV="0.9"/>
+		</Effects>
+	</Spell>
+	<Spell Name="Spell_baihu">
+		<DisplayName>白虎符</DisplayName>
+		<Desc>大幅度提升剑修能力</Desc>
+		<Template>Spell/main_texture_bishu01</Template>
+		<Effects>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="50"/>
+			<li Name="NpcFight_FabaoRepelDistanceAddV" AddV="10"/>
+			<li Name="NpcFight_FabaoFlySpeedAddP" AddV="20"/>
+			<li Name="NpcFight_FabaoTurnSpeedAddP" AddV="10"/>
+			<li Name="NpcFight_FabaoRepelResistanceAddV" AddP="10"/>
+			<li Name="NpcFight_FabaoTrailingLengthAddP" AddV="10"/>
+		</Effects>
+	</Spell>
+	<Spell Name="Spell_zhuque">
+		<DisplayName>朱雀符</DisplayName>
+		<Desc>大幅度提升法修能力</Desc>
+		<Template>Spell/main_texture_bishu01</Template>
+		<Effects>
+			<li Name="NpcFight_SpellLingCostAddP" AddP="-1"/>
+			<li Name="NpcFight_SpellCastTimeAddP" AddP="-1"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="50"/>
+			<li Name="NpcFight_SpellCoolDownAddP" AddP="-1"/>
+		</Effects>
+	</Spell>
+	<Spell Name="Spell_xuanwu">
+		<DisplayName>玄武符</DisplayName>
+		<Desc>大幅度提升护盾力</Desc>
+		<Template>Spell/main_texture_bishu01</Template>
+		<Effects>
+			<li Name="NpcFight_FabaoLingRecoverAddP" BAddP="50"/>
+			<li Name="NpcFight_FabaoMaxLingAddP" AddP="10"/>
+			<li Name="NpcFight_ShieldConversionEquipAdd" AddV="1"/>
+			<li Name="NpcFight_ShieldConversionRateAddP" AddV="5"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="1"/>
+		</Effects>
+	</Spell>		
+</List></Spells>

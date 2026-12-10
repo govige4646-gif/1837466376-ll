@@ -1,0 +1,100 @@
+<!--丹炉丹方：需求等级、成功率、产量数量-->
+<DanFormulas><List>
+
+	<Dan Name="Dan_DecreaseAbilityLv">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_TianJi</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<Dan Name="Dan_LingQi_Milion">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_TianLing</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<Dan Name="Dan_TianYuan">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_TianYuan</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<Dan Name="Dan_TianYan">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_TianYan</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<!--灵晶批量制作测试-->
+	<Dan Name="LingCrystal_Batch">
+		<Normal>1</Normal>
+		<ItemName>Item_LingCrystal</ItemName>
+		<Level>20</Level>
+		<SuccessRate>0</SuccessRate>
+		<Count>20</Count>
+	</Dan>
+	
+	
+	<!-- 降低天谴 GodPenaltyAddV-->
+	<Dan Name="Dan_HeDao">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_HeDao</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<!-- 增加根本灵气 _SPECIAL_NOADD_NpcLingMaxValue-->
+	<Dan Name="Dan_ShenLing">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_ShenLing</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<!-- 外道 修炼丹 c.九转金丹 Dan_HundredRefine -->
+	<Dan Name="Dan_WaiDao_XiuLian">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_WaiDao_XiuLian</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<!-- 外道 剑修丹 -->
+	<Dan Name="Dan_WaiDao_FaBaoDamage">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_WaiDao_FaBaoDamage</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<!-- 外道 法修丹 -->
+	<Dan Name="Dan_WaiDao_ShuDamage">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_WaiDao_ShuDamage</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+	<!-- 外道 剑灵丹 -->
+	<Dan Name="Dan_WaiDao_AddFaBaoCount">
+		<Normal>1</Normal>
+		<ItemName>Item_Dan_WaiDao_AddFaBaoCount</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-0.2</SuccessRate>
+		<Count>5</Count>
+	</Dan>
+	
+</List></DanFormulas>

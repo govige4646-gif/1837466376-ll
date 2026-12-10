@@ -1,0 +1,59 @@
+<ModifierDefs><List>
+
+	<Modifier Name="Dan_DecreaseAbilityLv" Type="Normal">
+		<DisplayName>天机丹</DisplayName>
+		<Desc>服用后大幅度降低道行。</Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="AbilityLvAddV" AddV="-500"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Dan_DecreaseGodPenalty" Type="Normal">
+		<DisplayName>合道丹</DisplayName>
+		<Desc>降低天谴。</Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="GodPenaltyAddV" AddV="-100"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Dan_AddLingBase" Type="Normal">
+		<DisplayName>神灵丹</DisplayName>
+		<Desc>增加根本灵气。</Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcLingMaxValue" BAddV="500"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Dan_WaiDao_FaBaoDamage" Type="Normal">
+		<DisplayName>外道剑神丹</DisplayName>
+		<Desc>增加法宝伤害。</Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_FabaoPowerAddP" AddP="25"/>
+			<li Name="NpcFight_FabaoPowerAddP" BAddP="0.5"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Dan_WaiDao_ShuDamage" Type="Normal">
+		<DisplayName>外道通天丹</DisplayName>
+		<Desc>增加法术伤害。</Desc>
+		<MaxStack>100</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="NpcFight_SpellPowerAddP" AddP="25"/>
+			<li Name="NpcFight_SpellPowerAddP" BAddP="0.5"/>
+		</Properties>
+	</Modifier>
+</List></ModifierDefs>
